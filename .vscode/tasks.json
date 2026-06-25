@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile Java Program",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "*.java"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$javac"]
+        },
+        {
+            "label": "Run FoodChain System",
+            "type": "shell",
+            "command": "java",
+            "args": [
+                "MainFoodChainDashboard"
+            ],
+            "dependsOn": "Compile Java Program",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "focus": true
+            }
+        }
+    ]
+}
